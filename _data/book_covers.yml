@@ -1,0 +1,241 @@
+# Intrinsic image sizes keep the spine and shadow aligned with each cover.
+/img/books/apress_pml.jpg:
+  width: 350
+  height: 500
+/img/books/packt_TL.jpg:
+  width: 406
+  height: 500
+/img/books/packt_gai.jpg:
+  width: 403
+  height: 500
+/img/books/packt_gai_2.png:
+  width: 537
+  height: 660
+/img/books/packt_rml.jpg:
+  width: 421
+  height: 500
+/img/books/packt_sma_r.jpg:
+  width: 406
+  height: 500
+/img/books/packt_wyntar.png:
+  width: 1008
+  height: 1390
+/img/books/r_cmls.jpg:
+  width: 405
+  height: 500
+/img/books/r_umlt.jpg:
+  width: 421
+  height: 500
+/img/bookshelf/10318275.webp:
+  width: 158
+  height: 260
+/img/bookshelf/105576.webp:
+  width: 172
+  height: 260
+/img/bookshelf/105578.webp:
+  width: 169
+  height: 260
+/img/bookshelf/108986.webp:
+  width: 180
+  height: 207
+/img/bookshelf/11007587.webp:
+  width: 172
+  height: 260
+/img/bookshelf/11084145.webp:
+  width: 171
+  height: 260
+/img/bookshelf/11125.webp:
+  width: 168
+  height: 260
+/img/bookshelf/128029.webp:
+  width: 172
+  height: 260
+/img/bookshelf/12820793.webp:
+  width: 180
+  height: 257
+/img/bookshelf/13624688.webp:
+  width: 180
+  height: 257
+/img/bookshelf/15842230.webp:
+  width: 174
+  height: 260
+/img/bookshelf/168668.webp:
+  width: 170
+  height: 260
+/img/bookshelf/17690.webp:
+  width: 169
+  height: 260
+/img/bookshelf/18622125.webp:
+  width: 166
+  height: 260
+/img/bookshelf/18693884.webp:
+  width: 172
+  height: 260
+/img/bookshelf/19788662.webp:
+  width: 150
+  height: 197
+/img/bookshelf/2122.webp:
+  width: 159
+  height: 260
+/img/bookshelf/21800391.webp:
+  width: 180
+  height: 236
+/img/bookshelf/21856367.webp:
+  width: 169
+  height: 260
+/img/bookshelf/21935265.webp:
+  width: 171
+  height: 260
+/img/bookshelf/23692271.webp:
+  width: 171
+  height: 260
+/img/bookshelf/24113.webp:
+  width: 171
+  height: 260
+/img/bookshelf/2429135.webp:
+  width: 174
+  height: 260
+/img/bookshelf/24709327.webp:
+  width: 174
+  height: 260
+/img/bookshelf/25448677.webp:
+  width: 161
+  height: 260
+/img/bookshelf/25541028.webp:
+  width: 172
+  height: 260
+/img/bookshelf/25568806.webp:
+  width: 168
+  height: 260
+/img/bookshelf/27318490.webp:
+  width: 170
+  height: 260
+/img/bookshelf/28257707.webp:
+  width: 174
+  height: 260
+/img/bookshelf/28374062.webp:
+  width: 174
+  height: 260
+/img/bookshelf/29939161.webp:
+  width: 171
+  height: 260
+/img/bookshelf/31170723.webp:
+  width: 171
+  height: 260
+/img/bookshelf/31455657.webp:
+  width: 169
+  height: 260
+/img/bookshelf/32315293.webp:
+  width: 167
+  height: 260
+/img/bookshelf/3320520.webp:
+  width: 171
+  height: 260
+/img/bookshelf/33600.webp:
+  width: 171
+  height: 260
+/img/bookshelf/34389773.webp:
+  width: 171
+  height: 260
+/img/bookshelf/386162.webp:
+  width: 107
+  height: 160
+/img/bookshelf/40611510.webp:
+  width: 180
+  height: 256
+/img/bookshelf/40948565.webp:
+  width: 171
+  height: 260
+/img/bookshelf/43327.webp:
+  width: 171
+  height: 260
+/img/bookshelf/43328.webp:
+  width: 160
+  height: 260
+/img/bookshelf/4352812.webp:
+  width: 170
+  height: 260
+/img/bookshelf/485894.webp:
+  width: 159
+  height: 260
+/img/bookshelf/49966677.webp:
+  width: 165
+  height: 260
+/img/bookshelf/51323367.webp:
+  width: 173
+  height: 260
+/img/bookshelf/51635906.webp:
+  width: 169
+  height: 260
+/img/bookshelf/53138083.webp:
+  width: 171
+  height: 260
+/img/bookshelf/54303329.webp:
+  width: 173
+  height: 260
+/img/bookshelf/54785515.webp:
+  width: 169
+  height: 260
+/img/bookshelf/55575967.webp:
+  width: 174
+  height: 260
+/img/bookshelf/56454.webp:
+  width: 180
+  height: 248
+/img/bookshelf/56481725.webp:
+  width: 163
+  height: 260
+/img/bookshelf/56556588.webp:
+  width: 171
+  height: 260
+/img/bookshelf/58735020.webp:
+  width: 174
+  height: 260
+/img/bookshelf/61058107.webp:
+  width: 174
+  height: 260
+/img/bookshelf/61439040.webp:
+  width: 177
+  height: 260
+/img/bookshelf/6289283.webp:
+  width: 169
+  height: 260
+/img/bookshelf/6411961.webp:
+  width: 172
+  height: 260
+/img/bookshelf/6578830.webp:
+  width: 172
+  height: 260
+/img/bookshelf/662.webp:
+  width: 164
+  height: 260
+/img/bookshelf/6969361.webp:
+  width: 164
+  height: 260
+/img/bookshelf/7137202.webp:
+  width: 172
+  height: 260
+/img/bookshelf/77203.webp:
+  width: 159
+  height: 260
+/img/bookshelf/774088.webp:
+  width: 167
+  height: 260
+/img/bookshelf/7913305.webp:
+  width: 173
+  height: 260
+/img/bookshelf/8045416.webp:
+  width: 160
+  height: 260
+/img/bookshelf/890.webp:
+  width: 176
+  height: 260
+/img/bookshelf/8909.webp:
+  width: 169
+  height: 260
+/img/bookshelf/968.webp:
+  width: 167
+  height: 260
+/img/bookshelf/976.webp:
+  width: 165
+  height: 260

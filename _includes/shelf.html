@@ -1,1 +1,23 @@
-<section class="site-section" id="shelf-{{ include.group }}"><div class="section-head"><h2>{{ include.title }}</h2></div><div class="shelf-grid">{% for book in site.data.books %}{% assign book_id = book.id | append: '' %}{% assign note = site.data.book_notes[book_id] %}{% assign review_url = note.review_url | default: book.review_url %}{% assign show = false %}{% if include.group == 'reading' and book.status == 'reading' %}{% assign show = true %}{% elsif include.group == 'notes' and book.status != 'reading' and review_url %}{% assign show = true %}{% elsif include.group == 'read' and book.status != 'reading' %}{% unless review_url %}{% assign show = true %}{% endunless %}{% endif %}{% if show and book.active != false %}<article class="shelf-entry" data-reading-book="{{ book.id }}"><a class="shelf-cover-stage" href="{{ book.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ book.title | escape }} on Goodreads">{% if book.cover_image %}<img class="book-cover shelf-cover" src="{{ book.cover_image | relative_url }}" alt="" loading="lazy" width="120" height="176">{% else %}<span class="shelf-cover-fallback">Cover unavailable</span>{% endif %}</a><h3><a href="{{ book.url }}" target="_blank" rel="noopener noreferrer">{{ book.title }}</a></h3><p class="shelf-author">{{ book.author }}</p><div class="shelf-notes">{% include link.html url=review_url text='Read my notes' %}</div></article>{% endif %}{% endfor %}</div></section>
+{% assign reading_books = site.data.books | where: 'status', 'reading' %}
+{% assign other_books = site.data.books | where_exp: 'book', "book.status != 'reading'" %}
+{% assign shelf_books = reading_books | concat: other_books %}
+{% assign reading_anchor = false %}{% assign read_anchor = false %}{% assign notes_anchor = false %}
+<section class="site-section shelf-collection" id="shelf-collection">
+  <div class="section-head"><h2>The collection</h2><p class="shelf-legend">Reading first <span aria-hidden="true">·</span> <svg width="12" height="16" viewBox="0 0 24 32" aria-hidden="true" focusable="false"><path d="M2 1h20v29L12 24 2 30Z" fill="currentColor"/></svg> With notes</p></div>
+  <div class="shelf-grid">
+  {% for book in shelf_books %}{% if book.active != false %}
+    {% assign book_id = book.id | append: '' %}{% assign note = site.data.book_notes[book_id] %}{% assign review_url = note.review_url | default: book.review_url %}
+    <article class="shelf-entry" data-reading-book="{{ book.id | escape }}">
+      {% if book.status == 'reading' and reading_anchor == false %}<span class="shelf-anchor" id="shelf-reading" aria-hidden="true"></span>{% assign reading_anchor = true %}{% endif %}
+      {% if book.status != 'reading' and read_anchor == false %}<span class="shelf-anchor" id="shelf-read" aria-hidden="true"></span>{% assign read_anchor = true %}{% endif %}
+      {% if book.status != 'reading' and review_url and notes_anchor == false %}<span class="shelf-anchor" id="shelf-notes" aria-hidden="true"></span>{% assign notes_anchor = true %}{% endif %}
+      {% capture cover_label %}{{ book.title }} on Goodreads{% endcapture %}
+      <div class="shelf-cover-stage">{% include book-cover.html image=book.cover_image size='shelf' url=book.url label=cover_label alt='' note_url=review_url title=book.title %}</div>
+      {% if book.status == 'reading' %}<p class="shelf-reading-label">Reading</p>{% endif %}
+      <h3><a href="{{ book.url | escape }}" target="_blank" rel="noopener noreferrer">{{ book.title | escape }}</a></h3>
+      <p class="shelf-author">{{ book.author | escape }}</p>
+      <div class="shelf-notes">{% include link.html url=review_url text='Read my notes' %}</div>
+    </article>
+  {% endif %}{% endfor %}
+  </div>
+</section>

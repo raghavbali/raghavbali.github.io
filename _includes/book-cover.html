@@ -1,0 +1,7 @@
+{%- assign cover = site.data.book_covers[include.image] -%}
+<div class="book-frame book-frame--{{ include.size }}{% unless cover %} book-frame--natural{% endunless %}{% unless include.image %} book-frame--fallback{% endunless %}"{% if cover %} style="--book-cover-ratio: {{ cover.width | times: 1.0 | divided_by: cover.height }};"{% endif %}>
+  {% if include.url %}<a class="book-cover-link" href="{{ include.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ include.label | escape }}">{% endif %}
+  {% if include.image %}<span class="book-jacket"><img class="book-cover{% if include.size == 'shelf' %} shelf-cover{% endif %}" src="{{ include.image | relative_url }}" alt="{{ include.alt | escape }}" width="{{ cover.width | default: 120 }}"{% if cover %} height="{{ cover.height }}"{% endif %} loading="lazy"></span>{% else %}<span class="shelf-cover-fallback">Cover unavailable</span>{% endif %}
+  {% if include.url %}</a>{% endif %}
+  {% if include.note_url %}<a class="shelf-note-marker" href="{{ include.note_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Read my notes on {{ include.title | escape }}" title="Read my notes"><svg width="24" height="32" viewBox="0 0 24 32" aria-hidden="true" focusable="false"><path d="M2 1h20v29L12 24 2 30Z" fill="currentColor"/><path d="M7 9h10M7 13h10M7 17h6" fill="none" stroke="white" stroke-width="1.5"/></svg></a>{% endif %}
+</div>
