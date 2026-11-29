@@ -14,6 +14,7 @@
   featured: true
   grant_date: '2023-12-26'
   attribution: Co-inventor
+  continuation_of: US12093651B1
 - id: /patent3
   title: Dynamic triggering of augmented reality assistance mode functionalities
   patent_id: US11663790B2
@@ -36,35 +37,39 @@
   status: Granted
 - id: /patent6
   title: Cybersecurity for sensitive-information utterances in interactive voice sessions using risk profiles
-  patent_id: US20220199073A1
+  patent_id: US11900927B2
   authors: Devikiran Ramadas;Gregory J Boss;Ninad Sathaye;<b>Raghav Bali</b>;Nitin Dwivedi
-  url: https://patents.google.com/patent/US20220199073A1/en?inventor=Raghav+Bali
-  status: Pending
+  url: https://patents.google.com/patent/US11900927B2/en
+  status: Granted
+  grant_date: '2024-02-13'
 - id: /patent7
   title: Routing of sensitive-information utterances through secure channels in interactive voice sessions
-  patent_id: US20230269291A1
+  patent_id: US12003575B2
   authors: Devikiran Ramadas;Ninad D. Sathaye;Gregory J. Boss;<b>Raghav Bali</b>
-  url: https://patents.google.com/patent/US20230269291A1/en?inventor=Raghav+Bali
-  status: Pending
+  url: https://patents.google.com/patent/US12003575B2/en
+  status: Granted
+  grant_date: '2024-06-04'
 - id: /patent8
   title: Systems and methods for awakening a user based on sleep cycle
   patent_id: US20230059947A1
   authors: <b>Raghav Bali</b>;Ninad D. Sathaye;Swapna Sourav Rout
   url: https://patents.google.com/patent/US20230059947A1/en?inventor=Raghav+Bali
-  status: Pending
+  status: Abandoned
 - id: /patent9
   title: Reinforcement learning machine learning models for intervention recommendation
-  patent_id: US20230252338A1
+  patent_id: US12443878B2
   authors: V. Kishore Ayyadevara;Rohan Khilnani;Swaroop S. Shekar;<b>Raghav Bali</b>;Joseph C. Cremaldi;Fritz
     T. Wilhelm;Vinod Burugupalli
-  url: https://patents.google.com/patent/US20230252338A1/en?inventor=Raghav+Bali
-  status: Pending
+  url: https://patents.google.com/patent/US12443878B2/en
+  status: Granted
+  grant_date: '2025-10-14'
 - id: /patent10
   title: Predictive document conversion
-  patent_id: US20210326631A1
+  patent_id: US12046064B2
   authors: Kartik Chaudhary;<b>Raghav Bali</b>;V Kishore Ayyadevara;Yerraguntla Yeshwanth Reddy
-  url: https://patents.google.com/patent/US20210326631A1/en?inventor=Raghav+Bali
-  status: Pending
+  url: https://patents.google.com/patent/US12046064B2/en
+  status: Granted
+  grant_date: '2024-07-23'
 - id: /patent11
   title: Predictive data analysis operations using a hierarchical intervention recommendation machine
     learning framework
@@ -72,3 +77,27 @@
   authors: Ninad D. Sathaye;Manoj Kapoor;Gregory J. Boss;<b>Raghav Bali</b>
   url: https://patents.google.com/patent/US20230325690A1/en?inventor=Raghav+Bali
   status: Pending
+- id: /patent12
+  title: Sentiment progression analysis
+  patent_id: US11886824B2
+  authors: Ninad D. Sathaye;<b>Raghav Bali</b>;Piyush Gupta;Krishnamohan Nandiraju
+  url: https://patents.google.com/patent/US11886824B2/en
+  status: Granted
+  grant_date: '2024-01-30'
+  continuation_of: US11256874B2
+- id: /patent13
+  title: Machine learning techniques for natural language processing using predictive entity scoring
+  patent_id: US12093651B1
+  authors: Nathan H. Funk;Eric D. Tryon;Amy L. Jensen;Sudheer Ponnala;M. P. S. Jagannadha Rao;<b>Raghav
+    Bali</b>;Veera Raghavendra Chikka;Subhadip Maji;Anudeep Srivatsav Appe
+  url: https://patents.google.com/patent/US12093651B1/en
+  status: Granted
+  grant_date: '2024-09-17'
+- id: /patent14
+  title: Reinforcement learning machine learning models for intervention recommendation
+  patent_id: US20260004198A1
+  authors: V. Kishore Ayyadevara;Rohan Khilnani;Swaroop S. Shekar;<b>Raghav Bali</b>;Joseph C. Cremaldi;Fritz
+    T. Wilhelm;Vinod Burugupalli
+  url: https://patents.google.com/patent/US20260004198A1/en
+  status: Pending
+  continuation_of: US12443878B2
