@@ -75,6 +75,9 @@
     #personal-site .entry{padding:24px 0;border-bottom:1px solid var(--site-line)}
     #personal-site .entry:first-child{padding-top:0}
     #personal-site .entry p{font-size:14px;color:var(--site-sub);margin-top:8px;max-width:650px}
+    #personal-site .patent-summary{color:var(--site-sub);font-size:14px;margin-bottom:20px}
+    #personal-site .entry .patent-continuation{font-size:12px}
+    #personal-site .entry[id^="patent-"]{scroll-margin-top:20px}
     #personal-site .entry h3{font-size:18px}
     #personal-site .role-list{display:grid;gap:0;margin:15px 0 30px}
     #personal-site .role{display:grid;grid-template-columns:118px 1fr;gap:24px;padding:17px 0;border-bottom:1px solid var(--site-line)}

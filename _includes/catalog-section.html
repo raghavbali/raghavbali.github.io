@@ -1,1 +1,8 @@
-<section class="site-section" id="{{ include.id }}"><div class="section-head"><h2>{{ include.title }}</h2></div><div class="entry-list{% if include.catalog == 'authored_books' %} authored-books-grid{% endif %}">{% for entry in site.data[include.catalog] %}{% if entry.active != false %}{% include catalog-entry.html item=entry catalog=include.catalog %}{% endif %}{% endfor %}</div></section>
+<section class="site-section" id="{{ include.id }}"><div class="section-head"><h2>{{ include.title }}</h2></div>
+{% if include.catalog == 'patents' %}
+  {% assign listed_patents = site.data.patents | where_exp: 'patent', 'patent.active != false' %}
+  {% assign granted_patents = listed_patents | where: 'status', 'Granted' %}
+  {% assign pending_patents = listed_patents | where: 'status', 'Pending' %}
+  <p class="patent-summary">Co-inventor on {{ granted_patents.size }} granted U.S. patents, with {{ pending_patents.size }} additional applications pending.</p>
+{% endif %}
+<div class="entry-list{% if include.catalog == 'authored_books' %} authored-books-grid{% endif %}">{% for entry in site.data[include.catalog] %}{% if entry.active != false %}{% include catalog-entry.html item=entry catalog=include.catalog %}{% endif %}{% endfor %}</div></section>
